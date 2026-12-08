@@ -1,0 +1,4 @@
+model.layers.21.mlp.down_proj.weight             12.3          0  [4222, 3947, 3321, 2926, 4449, 1705, 1390, 5326]
+model.layers.22.mlp.down_proj.weight             25.3          5  [4156, 1167, 417, 4263, 1911, 2337, 4196, 2139]
+model.layers.23.mlp.down_proj.weight             18.0         16  [209, 2333, 1247, 1951, 195, 298, 679, 2127]
+  time 1.1s  (a planted set shows as a layer with many neurons far above p99)

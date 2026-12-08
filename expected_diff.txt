@@ -1,0 +1,8 @@
+  model.layers.23.mlp.down_proj.weight             108,466/11,534,336  max|d|=0.2607  rows=2048 cols=53
+  model.layers.23.mlp.gate_proj.weight             108,448/11,534,336  max|d|=0.2505  rows=53 cols=2048
+  model.layers.23.mlp.up_proj.weight               108,460/11,534,336  max|d|=0.2264  rows=53 cols=2048
+VERDICT: TAMPERED
+  tensors changed: 3 / 269   values changed: 325,374 of 1,434,652,673 (0.02268%)
+  neuron indices: 53 touched, 53 shared by all projections
+   [195, 209, 216, 298, 336, 435, 463, 468, 484, 514, 640, 679, 708, 1032, 1247, 1261, 1275, 1401, 1411, 1634, 1862, 1876, 1951, 2127, 2140, 2236, 2333, 2494, 2519, 2706, 2757, 2896, 2933, 3146, 3158, 3254, 3321, 3425, 3512, 3529, 3647, 3867, 3892, 3944, 3990, 4197, 4416, 4532, 4670, 4916, 5465, 5512, 5554]
+  time 4.5s
